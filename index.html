@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>חלב עם הרוח — גבינות עיזים אורגניות, יודפת</title>
+<meta name="description" content="חוות חלב עם הרוח בהר השאבי ליד יודפת: גבינות מחלב עיזים אורגני, מסעדה בתיאום מראש וטעימות בגליל.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--cream:#f6e8c9;--cream2:#e8d3a2;--amber:#d99a3d;--ink:#170e06;--sage:#9db37c}
+html{scroll-behavior:auto}
+body{background:radial-gradient(120% 90% at 50% 0%,#3a2410 0%,#211307 45%,#120a04 100%);color:var(--cream);font-family:Heebo,sans-serif;overflow-x:hidden}
+#gl{position:fixed;inset:0;z-index:0}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(90% 75% at 50% 45%,transparent 55%,rgba(8,4,1,.72) 100%)}
+header{position:fixed;top:0;right:0;left:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(18px,4vw,52px);mix-blend-mode:normal}
+.logo{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-spacing:.01em}
+.logo small{display:block;font-family:Heebo;font-weight:400;font-size:11px;letter-spacing:.06em;color:var(--cream2)}
+.topcall{color:var(--ink);background:var(--cream);text-decoration:none;font-weight:700;padding:11px 22px;border-radius:999px;font-size:15px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+main{position:relative;z-index:2}
+section{min-height:108vh;display:flex;align-items:center;padding:120px clamp(20px,6vw,90px);position:relative}
+.panel{max-width:560px;pointer-events:none}
+.panel>*{pointer-events:auto}
+.right{margin-inline-start:auto}
+.num{font-family:"Frank Ruhl Libre",serif;font-size:clamp(54px,7vw,96px);line-height:.9;color:transparent;-webkit-text-stroke:1.5px rgba(246,232,201,.55);font-weight:900}
+.kicker{letter-spacing:.08em;font-size:12px;font-weight:700;color:var(--amber);margin:14px 0 10px}
+h1,h2{font-family:"Frank Ruhl Libre",serif;font-weight:900;line-height:.98;text-shadow:0 6px 40px rgba(0,0,0,.55)}
+h1{font-size:clamp(64px,11vw,168px)}
+h2{font-size:clamp(44px,6.4vw,92px)}
+h1 em,h2 em{font-style:normal;color:var(--amber)}
+.lead{margin-top:22px;font-size:clamp(17px,1.7vw,21px);line-height:1.75;font-weight:300;color:#f1e2c2;max-width:480px;text-shadow:0 2px 18px rgba(0,0,0,.8)}
+.badge{display:inline-flex;gap:10px;align-items:center;margin-top:26px;border:1px solid rgba(246,232,201,.35);background:rgba(23,14,6,.55);backdrop-filter:blur(8px);padding:10px 18px;border-radius:999px;font-size:15px}
+.badge b{color:var(--amber);font-size:19px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{text-decoration:none;font-weight:700;padding:16px 30px;border-radius:999px;font-size:17px;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.solid{background:var(--amber);color:#241304;box-shadow:0 16px 40px rgba(217,154,61,.35)}
+.btn.ghost{border:1px solid rgba(246,232,201,.5);color:var(--cream);background:rgba(23,14,6,.45);backdrop-filter:blur(8px)}
+.scrollhint{position:absolute;bottom:34px;right:50%;transform:translateX(50%);text-align:center;font-size:12px;letter-spacing:.08em;color:var(--cream2)}
+.scrollhint:after{content:"";display:block;width:1px;height:52px;margin:10px auto 0;background:linear-gradient(var(--amber),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(.3);transform-origin:top}60%{transform:scaleY(1)}100%{opacity:.2}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;max-width:520px}
+.chip{border:1px solid rgba(246,232,201,.32);background:rgba(23,14,6,.58);backdrop-filter:blur(8px);border-radius:999px;padding:9px 17px;font-size:15.5px}
+.chip b{color:var(--amber);font-weight:700}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px;max-width:520px}
+.fact{border-top:1px solid rgba(246,232,201,.3);padding-top:14px;background:linear-gradient(rgba(23,14,6,.35),transparent)}
+.fact b{font-family:"Frank Ruhl Libre",serif;font-size:30px;color:var(--amber);display:block}
+.fact span{font-size:14.5px;line-height:1.55;color:#ecd9ae}
+.final{text-align:center;justify-content:center}
+.final .panel{margin:0 auto;max-width:820px}
+.final .lead{margin-inline:auto}
+.final .cta{justify-content:center}
+footer{position:relative;z-index:2;text-align:center;padding:38px 20px 120px;color:#cdb27e;font-size:14px;line-height:2}
+footer a{color:var(--cream)}
+.mobilebar{display:none}
+@media(max-width:760px){
+ section{min-height:104vh;align-items:flex-end;padding:110px 22px 128px}
+ .panel{max-width:100%}
+ h1{font-size:74px}h2{font-size:50px}
+ .lead{font-size:17px}
+ .topcall{display:none}
+ .scrollhint{display:none}
+ .mobilebar{display:flex;position:fixed;bottom:0;right:0;left:0;z-index:30;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(18,10,4,.86);backdrop-filter:blur(14px);border-top:1px solid rgba(246,232,201,.18)}
+ .mobilebar a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:17px;padding:15px;border-radius:16px}
+ .mobilebar .call{background:var(--cream);color:var(--ink)}
+ .mobilebar .wa{background:#2e9e5b;color:#fff}
+ .facts{grid-template-columns:1fr 1fr}
+ section.final{padding-top:250px}
+}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div class="vignette"></div>
+<header>
+  <div class="logo">חלב עם הרוח<small>הר השאבי · יודפת · הגליל</small></div>
+  <a class="topcall" href="tel:+972505327387">050-532-7387</a>
+</header>
+<main>
+  <section id="hero">
+    <div class="panel">
+      <div class="kicker">חוות עיזים ומחלבה · גבינות אורגניות</div>
+      <h1>חלב<br>עם <em>הרוח</em></h1>
+      <p class="lead">למרגלות הר השאבי שבגליל, עדר עיזים רועה בגבעות — ומהחלב האורגני שלו נולדות גבינות שאין כמותן. גללו, והגלגל ייפתח.</p>
+      <div class="badge"><b>8.8</b> באיזי · 263 ביקורות</div>
+      <div class="cta">
+        <a class="btn solid" href="tel:+972505327387">לתיאום ביקור</a>
+        <a class="btn ghost" href="https://wa.me/972505327387">וואטסאפ לדליה</a>
+      </div>
+    </div>
+    <div class="scrollhint">גללו למטה</div>
+  </section>
+
+  <section>
+    <div class="panel right">
+      <div class="num">01</div>
+      <div class="kicker">המרעה</div>
+      <h2>העיזים אוכלות<br>רק <em>מהטבע</em></h2>
+      <p class="lead">העיזים של חלב עם הרוח ניזונות ממרעה טבעי בלבד — לכן החלב שלהן אורגני וטהור, וכל גבינה נושאת את ניחוחות הגליל שסביב החווה.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="panel">
+      <div class="num">02</div>
+      <div class="kicker">הידע</div>
+      <h2>מסרדיניה<br>עד <em>יודפת</em></h2>
+      <p class="lead">הידע להכנת הגבינות נאסף בהרי סרדיניה, קורסיקה, פרובאנס וטוסקנה — ידע מסורתי עתיק שנמהל בתנאים הארצישראליים והוליד גבינות מפתיעות.</p>
+      <div class="facts">
+        <div class="fact"><b>4</b><span>אזורי גבנות באירופה שמהם נאסף הידע</span></div>
+        <div class="fact"><b>100%</b><span>חלב עיזים אורגני ממרעה טבעי בלבד</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="panel right">
+      <div class="num">03</div>
+      <div class="kicker">הגבינות</div>
+      <h2>כל פרוסה<br>היא <em>סיפור</em></h2>
+      <p class="lead">מהשברייה העטופה בעלי גפן ועד הפחימה המצופה בפחם — מבחר גבינות שאפשר לטעום ולקנות בחווה, בתיאום מראש.</p>
+      <div class="chips">
+        <span class="chip"><b>שברייה</b> בעלי גפן</span>
+        <span class="chip"><b>פחימה</b> בציפוי פחם</span>
+        <span class="chip"><b>עיזבלה</b> חצי קשה</span>
+        <span class="chip"><b>קפרינו</b> עם פלפל</span>
+        <span class="chip"><b>ריקוטה</b> רגילה ומעושנת</span>
+        <span class="chip"><b>יוגורט ולבנה</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="panel">
+      <div class="num">04</div>
+      <div class="kicker">המסעדה</div>
+      <h2>אוכלים מול<br><em>הגבעות</em></h2>
+      <p class="lead">בחווה פועלת מסעדה מדי יום, בתיאום טלפוני מראש בלבד — לטעום מהגבינות, מהיין המקומי ומהאווירה השקטה והמיוחדת של הר השאבי.</p>
+      <div class="cta"><a class="btn solid" href="tel:+972505327387">הזמינו מקום · 050-532-7387</a></div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="panel">
+      <div class="kicker">אמנון ודליה · חוות חלב עם הרוח</div>
+      <h2>בואו לטעום<br>את <em>הרוח</em></h2>
+      <p class="lead">הר השאבי, יודפת, ד.נ. משגב · ביקור וקניית גבינות בתיאום מראש בלבד · נא לא להגיע עם כלבים</p>
+      <div class="cta">
+        <a class="btn solid" href="tel:+972505327387">חייגו עכשיו</a>
+        <a class="btn ghost" href="https://wa.me/972505327387">שלחו וואטסאפ</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  חלב עם הרוח · הר השאבי, יודפת · <a href="tel:+972505327387">050-532-7387</a><br>
+  קונספט דמו לא רשמי — הצעת עיצוב
+</footer>
+<div class="mobilebar">
+  <a class="call" href="tel:+972505327387">חייגו עכשיו</a>
+  <a class="wa" href="https://wa.me/972505327387">וואטסאפ</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+const canvas=document.getElementById('gl');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+const scene=new THREE.Scene();
+scene.fog=new THREE.Fog(0x1a0f05,14,30);
+const camera=new THREE.PerspectiveCamera(42,innerWidth/innerHeight,.1,100);
+camera.position.set(0,2.4,11);
+
+scene.add(new THREE.AmbientLight(0xffe6bd,.55));
+const key=new THREE.DirectionalLight(0xffd9a0,1.35);key.position.set(5,8,6);key.castShadow=true;
+key.shadow.mapSize.set(1024,1024);scene.add(key);
+const rim=new THREE.PointLight(0xd99a3d,1.1,30);rim.position.set(-7,3,-4);scene.add(rim);
+const fill=new THREE.PointLight(0x9db37c,.5,25);fill.position.set(6,-2,5);scene.add(fill);
+
+function cheeseTexture(base,hole){
+  const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');
+  x.fillStyle=base;x.fillRect(0,0,512,512);
+  for(let i=0;i<2600;i++){x.fillStyle='rgba(190,140,70,'+(Math.random()*.14)+')';x.fillRect(Math.random()*512,Math.random()*512,2,2);}
+  for(let i=0;i<46;i++){const r=6+Math.random()*30,px=Math.random()*512,py=Math.random()*512;
+    const g=x.createRadialGradient(px-r*.3,py-r*.3,1,px,py,r);
+    g.addColorStop(0,hole);g.addColorStop(.75,'rgba(214,170,100,.55)');g.addColorStop(1,'rgba(214,170,100,0)');
+    x.fillStyle=g;x.beginPath();x.ellipse(px,py,r,r*.72,Math.random()*3,0,7);x.fill();}
+  const t=new THREE.CanvasTexture(c);return t;
+}
+function woodTexture(){
+  const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');
+  x.fillStyle='#6b4423';x.fillRect(0,0,512,512);
+  for(let r=250;r>8;r-=7+Math.random()*10){x.strokeStyle='rgba('+(40+Math.random()*60|0)+',24,8,'+(.25+Math.random()*.4)+')';
+    x.lineWidth=2+Math.random()*4;x.beginPath();x.arc(256,256,r,0,7);x.stroke();}
+  return new THREE.CanvasTexture(c);
+}
+const topMat=new THREE.MeshStandardMaterial({map:cheeseTexture('#f2dcab','#c99b58'),roughness:.62,side:THREE.DoubleSide});
+const cutMat=new THREE.MeshStandardMaterial({map:cheeseTexture('#f7e7bd','#d9b26e'),roughness:.55,side:THREE.DoubleSide});
+const rindMat=new THREE.MeshStandardMaterial({color:0x9e5f24,roughness:.92,side:THREE.DoubleSide});
+const ashMat=new THREE.MeshStandardMaterial({color:0x3a332c,roughness:1});
+
+const world=new THREE.Group();scene.add(world);
+// wooden board
+const board=new THREE.Mesh(new THREE.CylinderGeometry(2.75,2.9,.22,64),
+  [new THREE.MeshStandardMaterial({color:0x54331a,roughness:.9}),
+   new THREE.MeshStandardMaterial({map:woodTexture(),roughness:.85}),
+   new THREE.MeshStandardMaterial({color:0x3d2412,roughness:.95})]);
+board.position.y=-1.18;board.receiveShadow=true;world.add(board);
+
+// main wheel (300deg) + wedge (60deg)
+const R=1.85,H=1.05,GAP=Math.PI/3;
+function wheelPart(thetaStart,thetaLen){
+  const g=new THREE.CylinderGeometry(R,R,H,72,1,false,thetaStart,thetaLen);
+  const m=new THREE.Mesh(g,[rindMat,topMat,topMat]);
+  m.castShadow=true;m.receiveShadow=true;return m;
+}
+const wheel=new THREE.Group();world.add(wheel);
+const main=wheelPart(GAP/2,Math.PI*2-GAP);wheel.add(main);
+const wedgePivot=new THREE.Group();wheel.add(wedgePivot);
+const wedge=wheelPart(-GAP/2,GAP);wedgePivot.add(wedge);
+// cut faces for wedge + main (cream planes)
+function cutFace(angle,parent){
+  const p=new THREE.Mesh(new THREE.PlaneGeometry(R,H),cutMat);
+  p.position.set(Math.sin(angle)*R/2,0,Math.cos(angle)*R/2);
+  p.rotation.y=angle+Math.PI/2;p.castShadow=true;parent.add(p);return p;
+}
+cutFace(-GAP/2,wedgePivot);cutFace(GAP/2,wedgePivot);
+cutFace(GAP/2,wheel);cutFace(-GAP/2,wheel);
+wheel.position.y=-.52;wheel.rotation.x=.12;
+
+// small ash-coated wheel + mini wheel stacked behind
+const mini=new THREE.Mesh(new THREE.CylinderGeometry(.78,.78,.5,48),[ashMat,cutMat,cutMat]);
+mini.position.set(-2.35,-.82,-1.1);mini.castShadow=true;world.add(mini);
+const mini2=new THREE.Mesh(new THREE.CylinderGeometry(.58,.58,.42,48),[rindMat,topMat,topMat]);
+mini2.position.set(2.5,-.86,-.9);mini2.castShadow=true;world.add(mini2);
+
+// floating ingredients: grapes, leaves, peppercorns
+const floaters=new THREE.Group();scene.add(floaters);
+const grapeMat=new THREE.MeshStandardMaterial({color:0x4a2440,roughness:.35});
+for(let i=0;i<26;i++){
+  const s=new THREE.Mesh(new THREE.SphereGeometry(.09+Math.random()*.07,18,18),grapeMat);
+  const a=Math.random()*Math.PI*2,rad=3.1+Math.random()*2.2;
+  s.position.set(Math.cos(a)*rad,-1.6+Math.random()*4.4,Math.sin(a)*rad*.55-1);
+  s.userData={y:s.position.y,ph:Math.random()*7,sp:.5+Math.random()};floaters.add(s);
+}
+const leafMat=new THREE.MeshStandardMaterial({color:0x4f6b38,roughness:.7,side:THREE.DoubleSide});
+for(let i=0;i<20;i++){
+  const leaf=new THREE.Mesh(new THREE.SphereGeometry(.21,12,8),leafMat);
+  leaf.scale.set(1.25,.1,.45);
+  const a=Math.random()*Math.PI*2,rad=2.9+Math.random()*2.6;
+  leaf.position.set(Math.cos(a)*rad,-1.4+Math.random()*4.6,Math.sin(a)*rad*.5-.6);
+  leaf.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);
+  leaf.userData={y:leaf.position.y,ph:Math.random()*7,sp:.4+Math.random()*.7};floaters.add(leaf);
+}
+const pepMat=new THREE.MeshStandardMaterial({color:0x241a12,roughness:.5});
+for(let i=0;i<30;i++){
+  const p=new THREE.Mesh(new THREE.SphereGeometry(.045,10,10),pepMat);
+  const a=Math.random()*Math.PI*2,rad=2.4+Math.random()*2.4;
+  p.position.set(Math.cos(a)*rad,-1.8+Math.random()*4.8,Math.sin(a)*rad*.5);
+  p.userData={y:p.position.y,ph:Math.random()*7,sp:.6+Math.random()};floaters.add(p);
+}
+// cream / milk dust particles
+const N=900,pos=new Float32Array(N*3);
+for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*17;pos[i*3+1]=(Math.random()-.5)*10;pos[i*3+2]=(Math.random()-.5)*8-1;}
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+const dust=new THREE.Points(pg,new THREE.PointsMaterial({color:0xf6e8c9,size:.035,transparent:true,opacity:.55}));
+scene.add(dust);
+// soft ground shadow catcher
+const ground=new THREE.Mesh(new THREE.CircleGeometry(7,48),new THREE.ShadowMaterial({opacity:.4}));
+ground.rotation.x=-Math.PI/2;ground.position.y=-2.1;ground.receiveShadow=true;scene.add(ground);
+
+let target={rotY:-.5,wedgeOut:0,wedgeRot:0,camY:2.4,camZ:11,worldX:1.7,worldY:.15,tilt:.12};
+let cur=Object.assign({},target);
+const isMobile=()=>innerWidth<760;
+function layout(){
+  renderer.setSize(innerWidth,innerHeight);
+  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+}
+addEventListener('resize',layout);layout();
+
+gsap.registerPlugin(ScrollTrigger);
+let lenis=null;
+if(window.Lenis){lenis=new Lenis({duration:1.25,smoothWheel:true});
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);}
+
+const stages=[
+ {rotY:-.5,wedgeOut:0,   wedgeRot:0,   camY:2.4,camZ:11, side:-1,worldY:.15,tilt:.12},
+ {rotY:.7, wedgeOut:.35, wedgeRot:.25, camY:1.7,camZ:10, side:1, worldY:.05,tilt:.2},
+ {rotY:1.9,wedgeOut:1.15,wedgeRot:.7,  camY:2.9,camZ:9.4,side:-1,worldY:-.05,tilt:.34},
+ {rotY:3.1,wedgeOut:1.9, wedgeRot:1.15,camY:1.5,camZ:9,  side:1, worldY:.1, tilt:.18},
+ {rotY:4.3,wedgeOut:1.2, wedgeRot:.8,  camY:2.2,camZ:10, side:-1,worldY:0,  tilt:.26},
+ {rotY:5.8,wedgeOut:0,   wedgeRot:0,   camY:2.6,camZ:11.5,side:0,worldY:.55,tilt:.1}
+];
+function applyStage(p){ // p 0..5
+  const i=Math.min(4,Math.floor(p)),f=p-i,a=stages[i],b=stages[i+1];
+  const L=(k)=>a[k]+(b[k]-a[k])*f;
+  target.rotY=L('rotY');target.wedgeOut=L('wedgeOut');target.wedgeRot=L('wedgeRot');
+  target.camY=L('camY');target.camZ=L('camZ');target.worldY=L('worldY');target.tilt=L('tilt');
+  target.worldX=L('side')*(isMobile()?0:2.1);
+  if(isMobile()){target.worldY+=3.3;target.camZ+=7.5;}
+}
+applyStage(0);cur=Object.assign({},target);
+ScrollTrigger.create({trigger:document.body,start:'top top',end:'bottom bottom',scrub:.4,
+  onUpdate:self=>applyStage(self.progress*5)});
+
+document.querySelectorAll('.panel').forEach(el=>{
+  gsap.fromTo(el,{y:70,opacity:0},{y:0,opacity:1,duration:1.1,ease:'power3.out',
+    scrollTrigger:{trigger:el,start:'top 82%'}});
+});
+
+const clock=new THREE.Clock();
+(function tick(){
+  requestAnimationFrame(tick);
+  const t=clock.getElapsedTime();
+  for(const k in cur)cur[k]+=(target[k]-cur[k])*.055;
+  world.position.x=cur.worldX;
+  world.position.y=cur.worldY+Math.sin(t*.8)*.07;
+  wheel.rotation.y=cur.rotY+Math.sin(t*.25)*.05;
+  wheel.rotation.x=cur.tilt;
+  // wedge slides out along its bisector (+Z in wheel space) and lifts/turns
+  wedgePivot.position.set(0,cur.wedgeOut*.38,cur.wedgeOut*1.05);
+  wedgePivot.rotation.x=-cur.wedgeRot*.55;
+  wedgePivot.rotation.y=cur.wedgeRot*.35;
+  floaters.children.forEach(o=>{o.position.y=o.userData.y+Math.sin(t*o.userData.sp+o.userData.ph)*.22;
+    o.rotation.y+=.003*o.userData.sp;});
+  dust.rotation.y=t*.016;
+  camera.position.y=cur.camY;camera.position.z=cur.camZ;
+  camera.lookAt(cur.worldX*.55,.1,0);
+  renderer.render(scene,camera);
+})();
+})();
+</script>
+</body>
+</html>
